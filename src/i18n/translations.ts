@@ -168,8 +168,8 @@ export const experienceData: ExperienceItem[] = [
     },
     period: "Mar 2026 — Present",
     detail: {
-      en: "Developing dexterous teleoperation frameworks, sim-to-real pipelines, and predictive world models.",
-      zh: "开发灵巧遥操作框架，执行高保真的仿真到现实（sim-to-real）迁移，并构建预测性世界模型。",
+      en: "Developing learning algorithms, policy architectures, and sim-to-real pipelines for dexterous hands, focused on test-time adaptation and cross-trial improvement.",
+      zh: "为灵巧手开发学习算法、策略架构与仿真到现实（sim-to-real）流程，聚焦测试时自适应与跨尝试改进。",
     },
   },
   {
@@ -192,7 +192,7 @@ export const experienceData: ExperienceItem[] = [
     },
     period: "Oct 2025 — May 2026",
     detail: {
-      en: "LiDAR–camera fusion for FTENTH and path planning for an autonomous go-kart.",
+      en: "LiDAR–camera fusion for F1TENTH and path planning for an autonomous go-kart.",
       zh: "为 F1TENTH 实现激光雷达与相机融合，并为自主卡丁车设计路径规划。",
     },
   },
