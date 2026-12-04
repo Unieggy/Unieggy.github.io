@@ -44,13 +44,12 @@ export const dict = {
         Plushies: "Plushies",
         Multitasking: "Multitasking",
         XRecommender: "X's recommender",
-        GeminiSpark: "Gemini's daily Spark digest",
         MacKeyboard: "Mac's native keyboard",
         Btw: "/btw",
       },
       dislikes: {
         LinkedInPosts: "LinkedIn posts (most of them)",
-        CodexPermissions: "Codex permissions you can't change mid-run",
+        Cinnamon: "Cinnamon",
         JargonFirst: "Explanations that open with jargon instead of intuition",
       },
       categories: {
@@ -89,7 +88,7 @@ export const dict = {
       writing: "写作",
       empty: "暂无内容。",
       bio: [
-        "你好，我是赖泽宇（Michael）。我在加州大学圣地亚哥分校读大二。我有口吃，还有两只我特别喜欢的玩偶。",
+        "你好，我是赖泽宇（Michael）。我在加州大学圣地亚哥分校读大二。我有天生的口吃，还有两只我特别喜欢的玩偶。",
         "我喜欢把聊天机器人拖进无休止却友好的辩论，直到我真正（或者基本）理解背后的概念为止。我也一直在努力搞懂生成模型与 Embodied AI 的最新进展。比起只读理论，我更想尽可能地上手真实的硬件与代码，与我能找到的最厉害的人一起构建、向他们学习。",
         "我还有一种可以称为“尖峰式注意力”的多任务能力。我的大脑就是拒绝一次只专注于一件事；只有同时处理好几项任务，我才真的觉得自己在工作",
       ],
@@ -100,13 +99,12 @@ export const dict = {
         Plushies: "玩偶",
         Multitasking: "多任务",
         XRecommender: "X 的推荐算法",
-        GeminiSpark: "Gemini Spark 的每日推送",
         MacKeyboard: "Mac 原生键盘",
         Btw: "/btw",
       },
       dislikes: {
         LinkedInPosts: "LinkedIn 上的帖子（大部分）",
-        CodexPermissions: "Codex 里中途改不了的权限设置",
+        Cinnamon: "肉桂",
         JargonFirst: "上来先堆术语、不讲直觉的解释",
       },
       categories: {
@@ -168,8 +166,8 @@ export const experienceData: ExperienceItem[] = [
     },
     period: "Mar 2026 — Present",
     detail: {
-      en: "Developing learning algorithms, policy architectures, and sim-to-real pipelines for dexterous hands, focused on test-time adaptation and cross-trial improvement.",
-      zh: "为灵巧手开发学习算法、策略架构与仿真到现实（sim-to-real）流程，聚焦测试时自适应与跨尝试改进。",
+      en: "Developing learning algorithms, policy architectures, and sim-to-real pipelines for dexterous manipulation, focused on test-time adaptation and cross-trial improvement.",
+      zh: "为灵巧操作开发学习算法、策略架构与仿真到现实（sim-to-real）流程，聚焦测试时自适应与跨尝试改进。",
     },
   },
   {

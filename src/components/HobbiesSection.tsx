@@ -38,12 +38,11 @@ const interests = [
   "Plushies",
   "Multitasking",
   "XRecommender",
-  "GeminiSpark",
   "MacKeyboard",
   "Btw",
 ] as const;
 
-const dislikes = ["LinkedInPosts", "CodexPermissions", "JargonFirst"] as const;
+const dislikes = ["LinkedInPosts", "Cinnamon", "JargonFirst"] as const;
 
 const pillClass =
   "px-3 py-1.5 rounded-full border border-surface-border/60 text-ash text-xs";
